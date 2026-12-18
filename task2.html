@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Info</title>
+</head>
+
+<body>
+
+<h1 style="text-align:center;">ABC College</h1>
+
+<!-- Navigation -->
+<a href="#about">about</a>
+<a href="#course">course</a>
+<a href="#admission">admission</a>
+<a href="#media">media</a>
+<br><br>
+
+<!-- About Section -->
+<h2 id="about">About College</h2>
+<p>This college provide quality education with excellent facilities.</p>
+
+<!-- Course Section -->
+<h2 id="course">Course Detail</h2>
+
+<table border="1" cellpadding="10" cellspacing="0">
+<tr>
+<th>Course</th>
+<th>Duration</th>
+<th>Fees</th>
+</tr>
+
+<tr>
+<td>MCA</td>
+<td>2 years</td>
+<td>70000</td>
+</tr>
+
+<tr>
+<td>BCA</td>
+<td>3 years</td>
+<td>50000</td>
+</tr>
+
+<tr>
+<td>MBA</td>
+<td>2 years</td>
+<td>90000</td>
+</tr>
+
+</table>
+
+<!-- Admission Form -->
+<h2 id="admission">Admission Form</h2>
+
+<label>Name:</label>
+<input type="text" name="myname" size="20" maxlength="20">
+<br><br>
+
+<label>Email:</label>
+<input type="text" name="email" size="20" maxlength="20">
+<br><br>
+
+<label>Gender:</label>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<br><br>
+
+<label>Course:</label>
+<select name="option">
+<option>BCA</option>
+<option>MCA</option>
+<option>MBA</option>
+</select>
+<br><br>
+
+<label>Hobbies:</label>
+<input type="checkbox" name="hobbies" value="sport"> Sport
+<input type="checkbox" name="hobbies" value="music"> Music
+<br><br>
+
+<input type="submit" value="Submit">
+
+<!-- Media Section -->
+<h2 id="media">Media</h2>
+
+<h3>Audio</h3>
+<audio controls>
+<source src="noone.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+
+<h3>Video</h3>
+<video width="320" height="240" controls>
+<source src="nicky.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+
+</body>
+</html>

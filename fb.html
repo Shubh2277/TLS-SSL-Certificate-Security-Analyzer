@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Facebook Login Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            color: #1877f2;
+            font-size: 40px;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 95%;
+            padding: 12px;
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #145dbf;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>facebook</h1>
+
+    <div class="box">
+        <input type="text" id="email" placeholder="Email or phone number">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="validateLogin()">Log In</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function validateLogin() {
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+            var message = document.getElementById("message");
+
+            if (email == "" || password == "") {
+                message.style.color = "red";
+                message.innerHTML = "Please fill all fields";
+            }
+            else if (password.length < 6) {
+                message.style.color = "red";
+                message.innerHTML = "Password must be at least 6 characters";
+            }
+            else {
+                message.style.color = "green";
+                message.innerHTML = "Login validation successful";
+            }
+        }
+    </script>
+
+</body>
+</html>

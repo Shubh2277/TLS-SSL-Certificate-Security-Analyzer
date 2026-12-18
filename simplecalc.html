@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+</head>
+<body>
+    <input type="text" id="box" placeholder="Enter like 3+4">
+    <button onclick="calc()">Calculate</button>
+    <script>
+        function calc(){
+        let input=document.getElementById("box");
+        input.value=eval(input.value);
+        }
+    </script>
+</body>
+</html>
